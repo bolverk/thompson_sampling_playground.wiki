@@ -1,0 +1,22 @@
+Given a set of $N$ measurements in the form of $x_n, y_n$ pairs, one can fit a linear relation to these measurements by minimising the following target function
+
+$$ \chi^2 = \sum_{n=0}^{N-1} \frac{\left(y_n-a x_n -b\right)^2}{\sigma^2}$$
+
+where $\sigma$ is the noise amplitude for each measurement. Deriving w.r.t to, and solving for the coefficients yields
+
+$$   a = \frac{\left< y x\right> - \left< y\right> \left< x\right>}{\left< x^2\right> - \left< x\right>^2} $$
+
+$$   b = \frac{\left< y x\right> \left< x \right> - \left< y\right> \left< x^2\right>}{\left< x^2\right> - \left< x\right>^2} $$
+
+The covariance matrix is given by
+
+$$ M_{a,b} = \begin{pmatrix}
+\left< x^2 \right> & \left< x\right> \\
+\left< x\right> & 1 \\
+\end{pmatrix}^{-1} $$
+
+The location of the root is given by $x_0 = -b/a$. The uncertainty in the location of the root is given by
+
+$$ \Delta x_0^2 = g^T M_{a,b} g = \frac{1}{N} \left[1 + \left(\left< x\right> - x_0\right)^2 \right]$$
+
+Thus we find that the uncertainty in the location of the root increases as the mean of the sampling points deviates from the location of the root. This explains why the method of Thompson sampling achieves higher accuracy compared to naive sampling methods.
