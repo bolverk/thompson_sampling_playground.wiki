@@ -1,3 +1,5 @@
+# One Dimensional Case
+
 Given a set of $N$ measurements in the form of $x_n, y_n$ pairs, one can fit a linear relation to these measurements by minimising the following target function
 
 $$ \chi^2 = \sum_{n=0}^{N-1} \frac{\left(y_n-a x_n -b\right)^2}{\sigma^2}$$
@@ -20,3 +22,5 @@ The location of the root is given by $x_0 = -b/a$. The uncertainty in the locati
 $$ \Delta x_0^2 = g^T M_{a,b} g = \frac{\sigma^2}{N} \left[1 + \frac{\left(\left< x\right> - x_0\right)^2}{\left< x^2\right> - \left< x\right>^2} \right]$$
 
 Thus we find that the uncertainty in the location of the root increases as the mean of the sampling points deviates from the location of the root. This explains why the method of Thompson sampling achieves higher accuracy compared to naive sampling methods.
+
+# Multidimensional case
