@@ -38,3 +38,9 @@ $$ \mathbf{b} = \left<\mathbf{y}\right> - \left[\left<\mathbf{y} \mathbf{x}^t\ri
 The root is given by
 
 $$ \mathbf{x}_0 = \left[\left<\mathbf{x} \mathbf{x}^t\right> - \left<\mathbf{x}\right> \left<\mathbf{x}^t\right>\right] \left[\left<\mathbf{y} \mathbf{x}^t\right> - \left<\mathbf{y}\right> \left<\mathbf{x}^t\right>\right]^{-1} \left<\mathbf{y}\right> - \left<\mathbf{x}\right>$$
+
+The error in the location of the root is given by
+
+$$ \Delta x_0^2 = \frac{\sigma^2}{N} {\rm tr} \left(\left(M^{-1}\right)^t M^{-1}\right) \left[1 + {\rm tr} \left(\left[\left<\mathbf{x} \mathbf{x}^t\right> - \left<\mathbf{x}\right> \left<\mathbf{x}^t\right>\right]^{-1} \left(\left<\mathbf{x}\right> - \mathbf{x}_0\right)\left(\left<\mathbf{x}\right> - \mathbf{x}_0\right)^t \right)\right] $$
+
+where $\sigma$ is the uncertainty in the value of a single entry. Again we find that the minimum uncertainty is obtain when the function is sampled close to the root
