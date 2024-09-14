@@ -8,7 +8,7 @@ where $\sigma$ is the noise amplitude for each measurement. Deriving w.r.t to, a
 
 $$   a = \frac{\left< y x\right> - \left< y\right> \left< x\right>}{\left< x^2\right> - \left< x\right>^2} $$
 
-$$   b = \frac{\left< y x\right> \left< x \right> - \left< y\right> \left< x^2\right>}{\left< x^2\right> - \left< x\right>^2} $$
+$$   b = \frac{\left< y\right> \left< x^2\right> - \left< y x\right> \left< x \right>}{\left< x^2\right> - \left< x\right>^2} $$
 
 The covariance matrix is given by
 
