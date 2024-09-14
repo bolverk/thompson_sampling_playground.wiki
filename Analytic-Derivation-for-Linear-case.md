@@ -24,3 +24,13 @@ $$ \Delta x_0^2 = g^T M_{a,b} g = \frac{\sigma^2}{N} \left[1 + \frac{\left(\left
 Thus we find that the uncertainty in the location of the root increases as the mean of the sampling points deviates from the location of the root. This explains why the method of Thompson sampling achieves higher accuracy compared to naive sampling methods.
 
 # Multidimensional case
+
+In the multidimensional case the target function is given by
+
+$$ \chi^2 = \sum_{n=0}^{N-1} \left|\mathbf{y}_n - \mathbf{M} \mathbf{x}_n - \mathbf{b} \right|^2$$
+
+Solving for the parameters yields:
+
+$$ \mathbf{M} = \left[\left<\mathbf{y} \mathbf{x}^t\right> - \left<\mathbf{y}\right> \left<\mathbf{x}^t\right>\right] \left[\left<\mathbf{x} \mathbf{x}\right> - \left<\mathbf{x}\right> \left<\mathbf{x}^t\right>\right]^{-1}$$
+
+$$ \mathbf{b} = \left<\mathbf{y}\right> - \left[\left<\mathbf{y} \mathbf{x}^t\right> - \left<\mathbf{y}\right> \left<\mathbf{x}^t\right>\right] \left[\left<\mathbf{x} \mathbf{x}\right> - \left<\mathbf{x}\right> \left<\mathbf{x}^t\right>\right]^{-1} \left<\mathbf{x}\right>$$
