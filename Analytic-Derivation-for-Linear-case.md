@@ -31,6 +31,6 @@ $$ \chi^2 = \sum_{n=0}^{N-1} \left|\mathbf{y}_n - \mathbf{M} \mathbf{x}_n - \mat
 
 Solving for the parameters yields:
 
-$$ \mathbf{M} = \left[\left<\mathbf{y} \mathbf{x}^t\right> - \left<\mathbf{y}\right> \left<\mathbf{x}^t\right>\right] \left[\left<\mathbf{x} \mathbf{x}\right> - \left<\mathbf{x}\right> \left<\mathbf{x}^t\right>\right]^{-1}$$
+$$ \mathbf{M} = \left[\left<\mathbf{y} \mathbf{x}^t\right> - \left<\mathbf{y}\right> \left<\mathbf{x}^t\right>\right] \left[\left<\mathbf{x} \mathbf{x}^t\right> - \left<\mathbf{x}\right> \left<\mathbf{x}^t\right>\right]^{-1}$$
 
-$$ \mathbf{b} = \left<\mathbf{y}\right> - \left[\left<\mathbf{y} \mathbf{x}^t\right> - \left<\mathbf{y}\right> \left<\mathbf{x}^t\right>\right] \left[\left<\mathbf{x} \mathbf{x}\right> - \left<\mathbf{x}\right> \left<\mathbf{x}^t\right>\right]^{-1} \left<\mathbf{x}\right>$$
+$$ \mathbf{b} = \left<\mathbf{y}\right> - \left[\left<\mathbf{y} \mathbf{x}^t\right> - \left<\mathbf{y}\right> \left<\mathbf{x}^t\right>\right] \left[\left<\mathbf{x} \mathbf{x}^t\right> - \left<\mathbf{x}\right> \left<\mathbf{x}^t\right>\right]^{-1} \left<\mathbf{x}\right>$$
