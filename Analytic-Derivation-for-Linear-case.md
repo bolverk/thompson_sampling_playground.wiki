@@ -34,3 +34,7 @@ Solving for the parameters yields:
 $$ \mathbf{M} = \left[\left<\mathbf{y} \mathbf{x}^t\right> - \left<\mathbf{y}\right> \left<\mathbf{x}^t\right>\right] \left[\left<\mathbf{x} \mathbf{x}^t\right> - \left<\mathbf{x}\right> \left<\mathbf{x}^t\right>\right]^{-1}$$
 
 $$ \mathbf{b} = \left<\mathbf{y}\right> - \left[\left<\mathbf{y} \mathbf{x}^t\right> - \left<\mathbf{y}\right> \left<\mathbf{x}^t\right>\right] \left[\left<\mathbf{x} \mathbf{x}^t\right> - \left<\mathbf{x}\right> \left<\mathbf{x}^t\right>\right]^{-1} \left<\mathbf{x}\right>$$
+
+The root is given by
+
+$$ \mathbf{x}_0 = \left[\left<\mathbf{x} \mathbf{x}^t\right> - \left<\mathbf{x}\right> \left<\mathbf{x}^t\right>\right] \left[\left<\mathbf{y} \mathbf{x}^t\right> - \left<\mathbf{y}\right> \left<\mathbf{x}^t\right>\right]^{-1} \left<\mathbf{y}\right> - \left<\mathbf{x}\right>$$
