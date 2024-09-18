@@ -1,0 +1,21 @@
+Suppose we want to fit $N$ measurements $\mathbf{y}_n$ where $N>n \ge 0$ to an ansatz of the form $f \left(\mathbf{x}_n, \mathbf{c}\right)$ where $\mathbf{x}_n$ are controlled quantities and $\mathbf{c}$ are the parameters we want to fit. We therefore assume that $\mathbf{y}_n = f \left(\mathbf{x}_n, \tilde{\mathbf{c}}\right) + \Delta \mathbf{y}_n$ where $\tilde{\mathbf{c}}$ are the true values of the parameters and $\Delta y_n$ are the random errors. Parameters can be calibrated by minimising the following target functions
+
+$$\chi^2 = \sum_{n=0}^{N-1} \left[\Delta \mathbf{y}_n + f\left(\mathbf{x}_n,\tilde{\mathbf{c}}\right) - f\left(\mathbf{x}_n,\mathbf{c}\right) \right]^2$$
+
+We are interested in the regime where the errors are small and the inferred parameters are close to the real ones. In this case, we can simplify the expression by using Taylor expansion
+
+$$\chi^2 \approx \sum_{n=0}^{N-1} \left[\Delta \mathbf{y}_n - \mathbf{J}_n \Delta \mathbf{c} \right]^2$$
+
+where $\Delta \mathbf{c} = \mathbf{c} - \tilde{\mathbf{c}}$ and $\mathbf{J}_n = \nabla_c f\left(\mathbf{x}_n,\tilde{\mathbf{c}}\right)$ is the Jacobian matrix. Minimum is attained at
+
+$$\Delta \mathbf{c} = \mathbf{M}^{-1} \mathbf{v}$$
+
+$$\mathbf{M} = \sum_{n=0}^{N-1} \mathbf{J}_n^T \mathbf{J}_n$$
+
+$$\mathbf{v} = \sum_{n=0}^{N-1} \mathbf{J}_n^T \Delta \mathbf{y}_n$$
+
+The magnitude of the error in the the parameters is
+
+$$ \Delta c^2 = \sigma_y^2 /\sum_{n=0}^{N-1} {\rm tr} \left(\mathbf{J}_n^T \mathbf{J}_n\right)$$
+
+where $\sigma_y$ is the noise amplitude. Hence we find that to minimise the error we need to maximise the entries of the Jacobian matrix
