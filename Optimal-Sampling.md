@@ -27,3 +27,17 @@ where $\sigma_y$ is the noise amplitude. Hence we find that to minimise the erro
 ## One Dimensional
 
 In this case $f = \left(1+\cos \left(\alpha - \beta\right)\right)^2 + \sin \left(\alpha - \beta\right)^2 = 2 + 2 \cos \left(\alpha-\beta\right)$. The gradient is given by $\left. \frac{df}{d\alpha} \right|_{\alpha=\tilde{\alpha}} = -2 \sin(\tilde{\alpha} - \beta)$. Maximum gradient is therefore attained when $\tilde{\alpha} - \beta = \pm \pi / 2$. In other words, the optimal sampling points are perpendicular to the line connecting the extrema.
+
+## Multi - Dimensional
+
+In this case
+
+$$ f \left(\vec{\alpha}, \vec{\beta} \right) = \sum_{l=0}^{L-1} \sum_{k=0}^{L-1} \cos \left(\alpha_l - \alpha_k - \beta_l + \beta_k\right)$$
+
+The gradient is given by
+
+$$ \frac{\partial f}{\partial \alpha_m} = \sum_{l=0}^{L-1} \sin \left(\alpha_m - \alpha_l - \beta_m + \beta_l\right) $$
+
+The gradient RMS is given by
+
+$$ \sum_{m=0}^{L-1} \left(\frac{\partial f}{\partial \alpha_m}\right)^2 = $$
