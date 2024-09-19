@@ -40,4 +40,14 @@ $$ \frac{\partial f}{\partial \alpha_m} = \sum_{l=0}^{L-1} \sin \left(\alpha_m -
 
 The gradient RMS is given by
 
-$$ \sum_{m=0}^{L-1} \left(\frac{\partial f}{\partial \alpha_m}\right)^2 = $$
+$$ G = \sum_{m=0}^{L-1} \left(\frac{\partial f}{\partial \alpha_m}\right)^2 = $$
+
+$$ = \sum_{l=0}^{L-1} \sin^2 \left(\Delta \beta_l\right) \left[\sum_{l=0}^{L-1} \cos \left(\Delta \beta_l\right)\right]^2 $$
+
+$$ + \sum_{l=0}^{L-1} \cos^2 \left(\Delta \beta_l\right) \left[\sum_{l=0}^{L-1} \sin \left(\Delta \beta_l\right)\right]^2 $$
+
+$$ -\sum_{l=0}^{L-1} \sin \left(2\left(\Delta \beta_l\right)\right) \sum_{l=0}^{L-1} \sin \left(\Delta \beta_l\right) \sum_{l=0}^{L-1} \cos \left(\Delta  \beta_l\right)$$
+
+where $\Delta \beta_l = \beta_l - \alpha_l$. Maximal gradient is attained when
+
+$$ \frac{\partial G}{\partial \Delta \beta_m} = $$
