@@ -18,15 +18,29 @@ $$\mathbf{v} = \sum_{n=0}^{N-1} \mathbf{J}_n^T \Delta \mathbf{y}_n$$
 
 The magnitude of the error in the the parameters is
 
-$$ \Delta c^2 = \sigma_y^2 /\sum_{n=0}^{N-1} {\rm tr} \left(\mathbf{J}_n^T \mathbf{J}_n\right)$$
+$$ \Delta c^2 = \sigma_y^2 / G$$
 
-where $\sigma_y$ is the noise amplitude. Hence we find that to minimise the error we need to maximise the entries of the Jacobian matrix
+where $\sigma_y$ is the noise amplitude and $G = \sum_{n=0}^{N-1} {\rm tr} \left(\mathbf{J}_n^T \mathbf{J}_n\right)$ is the sum of the Frobenius norm of the Jacobians. Hence we find that to minimise the error we need to maximise the entries of the Jacobian matrix
 
 # Phase Alignment
 
 ## One Dimensional
 
 In this case $f = \left(1+\cos \left(\alpha - \beta\right)\right)^2 + \sin \left(\alpha - \beta\right)^2 = 2 + 2 \cos \left(\alpha-\beta\right)$. The gradient is given by $\left. \frac{df}{d\alpha} \right|_{\alpha=\tilde{\alpha}} = -2 \sin(\tilde{\alpha} - \beta)$. Maximum gradient is therefore attained when $\tilde{\alpha} - \beta = \pm \pi / 2$. In other words, the optimal sampling points are perpendicular to the line connecting the extrema.
+
+The sum of the Frobenius norms of the gradients is given by
+
+$$ G = \sum_{n=0}^{N-1} \sin^2 \left(\tilde{\alpha}-\beta_n\right) $$
+
+In the optimal case $\beta_n = \tilde{\alpha} + \pi/2$ we get
+
+$$ G_o = \sum_{n=0}^{N-1} 1 = N$$
+
+For comparison, if the angles are sampled uniformly around the unit circle, i.e. $\beta_n = 2 \pi n / N - \alpha_0$ we get
+
+$$G_u = \sum_{n=0}^{N-1} \sin^2 \left(2 \pi n/N\right) = N/2$$
+
+Hence the optimal strategy reduces the variances by a factor of 2 compared with the uniform sampling strategy, and this translate to a factor of $\sqrt{2}$ in the angle uncertainty.
 
 ## Multi - Dimensional
 
