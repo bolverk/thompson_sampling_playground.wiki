@@ -62,6 +62,4 @@ $$ + \sum_{l=0}^{L-1} \cos^2 \left(\Delta \beta_l\right) \left[\sum_{l=0}^{L-1} 
 
 $$ -\sum_{l=0}^{L-1} \sin \left(2\left(\Delta \beta_l\right)\right) \sum_{l=0}^{L-1} \sin \left(\Delta \beta_l\right) \sum_{l=0}^{L-1} \cos \left(\Delta  \beta_l\right)$$
 
-where $\Delta \beta_l = \beta_l - \alpha_l$. Maximal gradient is attained when the values of $\Delta \beta$ are distributed evenly across the unit circle, i.e.
-
-$$\Delta \beta_l = \frac{2\pi l}{L}$$
+where $\Delta \beta_l = \beta_l - \alpha_l$. Maximal gradient is attained when the half of $\Delta \beta$ 0 while the remaining half are $\pi/2$. In this case $G_o = L^3$ while random or uniform sampling yields $G_u = 2 L \left(L-1\right)$. That means that asymptotically, optimal sampling reduces the errors by a factor of $L/2$ compared with random sampling.
